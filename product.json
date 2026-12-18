@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "entrypoint": "乔思与小Wao-好友分享版/乔思与小Wao-独立版.exe",
+  "download_url": "https://github.com/luolanlingxue/qiaosi-wao/releases/download/v1.0.0/qiaosi-wao-windows-x64.zip",
+  "platform": "windows-x64",
+  "sha256": "272b53ccb370d71965142c42b0fcac5bac449326e7199e5c493db5561ecc015d",
+  "name": "乔思和小Wao桌宠",
+  "size_bytes": 10395403,
+  "requires": [
+    "Microsoft Edge WebView2 Runtime"
+  ]
+}
